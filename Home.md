@@ -21,9 +21,9 @@ The compost that is formed as a result of the above process has to be removed on
 
 Components using in Compost machines-
 Sl.no|Component|figure
-1|Agitating motor|
-2|Heater|
-3|Moisture and Heat sensor|
+1    |Agitating motor|
+2    |Heater|
+3    |Moisture and Heat sensor|
 
 Existing compost making machines-
 WEMI-4000:
