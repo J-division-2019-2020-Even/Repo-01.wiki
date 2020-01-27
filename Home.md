@@ -19,11 +19,10 @@ There is no crushing or grinding taking place in the machine & hence no wear-and
 
 The compost that is formed as a result of the above process has to be removed once in a month, which can be used for the plants in the garden. Thus our team completes the ecological loop.
 
-Components using in Compost machines-
-Sl.no|Component|figure
-1    |Agitating motor|
-2    |Heater|
-3    |Moisture and Heat sensor|
+Main Components using in Compost machines-
+1 Agitating motor
+2 Heater
+3 Moisture and Heat sensor
 
 Existing compost making machines-
 WEMI-4000:
