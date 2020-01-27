@@ -18,15 +18,34 @@ Thereafter, the microbes are activated due to high temperature & they decompose 
 There is no crushing or grinding taking place in the machine & hence no wear-and-tear which contributes to the long life span of our machine. The blades in the machine are only for stirring and mixing of waste.
 
 The compost that is formed as a result of the above process has to be removed once in a month, which can be used for the plants in the garden. Thus our team completes the ecological loop.
+
 Components using in Compost machines-
-
 *Battery *Motors *Blades *moisture sensors etc.
+
 Existing compost making machines-
+'()*"+++,
+(	3	EF	B!B	EF	B	BBEFB	FFDFB		B	
+B3	BFBBF	B"6E	B7	EB&B *7&*-1118
+BBF	FB	,110,B	FFDFB	FFB "B	F	B
+FFB	FBEE	EFDDBDEBE FDDCFB
+	E	EB	%	E6,,8FFBBDFB	BE	FBEFB
+FD	EFBBBB	EB 	9 	BBFBABBE		BBCB
+9BE	!BB	CE	BE	EFF	C	6	8BE	F
+	FBEF	BBF	EF&BE	E	F	BF9E
+	B	!EF$	BBBEBB	B		:;64F	
+:;4F	:,$F;-EBB	F8	F			BFB!		9B	
+DDFBEBE	EFDD BEBDEBE</=
+"!FBBDEBEEEDFB	E	FB	B	FFFB	F/1EF
+F	FB>/EFF	F	FBEBBE	FBBDFB	BE	
+F	BBDFBBEB!FBBEBDFB
+FD!CFBED	DFBBBF	FBB)B	FDD!A
+
 
-https://www.youtube.com/watch?v=_85hMSlIf6s https://www.youtube.com/watch?v=lXVXb7rp7HU https://www.youtube.com/watch?v=aPIdtDkVp6g https://i.ytimg.com/an_webp/NgGAJmPUuWk/mqdefault_6s.webp?du=3000&sqp=CJjatPEF&rs=AOn4CLC-AlxyyNm2Jv2jicKHvuXTm3SXbQ https://www.youtube.com/watch?v=zPtfJ3w2Yv0
-Advantages of Composting machine-
-
-*It is fast in processing-: *It is fully automatic-: *It can compost all types of organic waste-:
-
-    It occupies small floor space-: *It has effective power control systems-: *The internal mixing blades automatically stop when compost removal door is opened.
+Advantages of Composting machine:
+*It is fast in processing.
+*It is fully automatic.
+*It can compost all types of organic waste.
+*It occupies small floor space.
+*It has effective power control systems.
+*The internal mixing blades automatically stop when compost removal door is opened.
 
