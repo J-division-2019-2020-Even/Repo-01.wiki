@@ -23,23 +23,9 @@ Components using in Compost machines-
 *Battery *Motors *Blades *moisture sensors etc.
 
 Existing compost making machines-
-'()*"+++,
-(	3	EF	B!B	EF	B	BBEFB	FFDFB		B	
-B3	BFBBF	B"6E	B7	EB&B *7&*-1118
-BBF	FB	,110,B	FFDFB	FFB "B	F	B
-FFB	FBEE	EFDDBDEBE FDDCFB
-	E	EB	%	E6,,8FFBBDFB	BE	FBEFB
-FD	EFBBBB	EB 	9 	BBFBABBE		BBCB
-9BE	!BB	CE	BE	EFF	C	6	8BE	F
-	FBEF	BBF	EF&BE	E	F	BF9E
-	B	!EF$	BBBEBB	B		:;64F	
-:;4F	:,$F;-EBB	F8	F			BFB!		9B	
-DDFBEBE	EFDD BEBDEBE</=
-"!FBBDEBEEEDFB	E	FB	B	FFFB	F/1EF
-F	FB>/EFF	F	FBEBBE	FBBDFB	BE	
-F	BBDFBBEB!FBBEBDFB
-FD!CFBED	DFBBBF	FBB)B	FDD!A
-
+WEMI-4000:
+Ohio University  became the  university  with the largest in-vessel compost facility in the United States with The Wright Environmental   Management,   Inc.   WEMI-4000   that   was installed in 2009. A2 ton in-vessel composting system, The tunnel  inside  the  system  is  controlled  for  air  supply  and temperature, a supply and exhaust fan and an air circulation shows  that  Composting  material  moves  through  a  set  of spinners that act to invert, homogenize, agitate and stack the material into the next zone. water will be added to the mix during  material  cross-mixing  if  needed  to  raise  moisture levels to the desired levels Material remains in the second tone for an additional r of days equivalent to the retention time in zone (7 days in Zone l and 7 days in Zone 2 equals 14 retention   days)   while   significant   stabilization   happens through  control  of  air  supply. Water and  temperaturethe best temperature range for composting organic waste in this system  is  50  degrees  Celsius  to  65  degrees  Celsius.  Any moisture  that drains  out  of the composting material flows into the pl that run along the base of the tunnel and from the plenums to sump boxes through pipes located at the sides of the tunnel. Leach ate is pumped back on to the composting material from the sump box through pipe locate at sum box.
+![](https://www.google.com/search?q=ohio+university+vessel+composter&client=firefox-b-d&sxsrf=ACYBGNSbigN1TcAKec_V12iF32Y2dSkiXA:1580136829912&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjr38WzhKTnAhW06nMBHSUlDP0Q_AUoAnoECAwQBA&biw=1093&bih=540#)
 
 Advantages of Composting machine:
 *It is fast in processing.
