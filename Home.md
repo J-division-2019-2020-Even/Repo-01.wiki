@@ -30,7 +30,8 @@ Ohio University  became the  university  with the largest in-vessel compost faci
 
 *Ridan  Composter  :
 The  Ridan  food  composter  uses  natural ingredients and processes to create a warm environment in which  food  waste  (nitrogen)  and  wood  (carbon)    can  mix with air and water. Unlike other composters, all this happens without  the  need  for  electricity,  making  your  Ridan  cheap and  easy  to  use Fig-3.  shows  that  heat  is  created  when micro-organisms, (including bacteria and fungi) break down the  organic  matter,  bio  food  waste  and  wood.  The  heat attracts even more hyper active microbes. Which make the composting  process  quick  and  efficient.  This  creates  the perfect composting condition. The food waste needs to stay inside the composter for a minimum of two weeks before it can be removed from the composter. Depending upon what sort  of food  is  being  composted  it  may  be  ready  to  spread straight  onto  the  garden.  However,  it  is  usually best  to mature the compost for 2-3 months in a maturation Box.
-
+Some of composting machines:-
+https://www.youtube.com/watch?v=_85hMSlIf6s https://www.youtube.com/watch?v=lXVXb7rp7HU https://www.youtube.com/watch?v=aPIdtDkVp6g https://i.ytimg.com/an_webp/NgGAJmPUuWk/mqdefault_6s.webp?du=3000&sqp=CJjatPEF&rs=AOn4CLC-AlxyyNm2Jv2jicKHvuXTm3SXbQ https://www.youtube.com/watch?v=zPtfJ3w2Yv0
 Advantages of Composting machine:
 *It is fast in processing.
 *It is fully automatic.
