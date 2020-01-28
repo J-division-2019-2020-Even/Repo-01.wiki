@@ -99,6 +99,7 @@ Advantages of Composting machine:
 | 06. | Provision to give out the product. |
 
 **Function Tree**
+
 | Cutting | Storing | Preparation |
 | ------- | ------- | ----------- |
 | Cut the organic materials | Holding Compost | Dispensing |
