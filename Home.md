@@ -109,6 +109,6 @@ Advantages of Composting machine:
 
 |   | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 | - | --------- | ------ | ------ | ------ | ------ |
-| 1. | # Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
-| 2. | # Mixing | Shaking chamber. | Manual | Blades |
-| 3. | # Indication of completion of process | Lights | Beeping sound | Machine stops |
+| 1. | Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
+| 2. | Mixing | Shaking chamber. | Manual | Blades |
+| 3. | Indication of completion of process | Lights | Beeping sound | Machine stops |
