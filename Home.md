@@ -97,10 +97,18 @@ Advantages of Composting machine:
 | 04. | Provision to add soil. |
 | 05. | Mixing the cut materials and soil. |
 | 06. | Provision to give out the product. |
-
+ 
 **Function Tree**
 
 | Cutting | Storing | Preparation |
 | ------- | ------- | ----------- |
 | Cut the organic materials | Holding Compost | Dispensing |
 | Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
+
+**Morphological Chart**
+
+|   | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
+| - | --------- | ------ | ------ | ------ | ------ |
+| 1. | # Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
+| 2. | # Mixing | Shaking chamber. | Manual | Blades |
+| 3. | # Indication of completion of process | Lights | Beeping sound | Machine stops |
