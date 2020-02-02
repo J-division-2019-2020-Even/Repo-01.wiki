@@ -45,12 +45,9 @@ Advantages of Composting machine:
 *The internal mixing blades automatically stop when compost removal door is opened.
 
 
-# Problem definition:-Design a semi-automatic bottle capping machine, which is able 
-to do accurate and hygienic capping process, it should be portable and user-friendly. Machine 
-must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 
-litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours 
-continuously. Machine should indicate the user after capping process is completed and should not 
-do capping in case if bottle is empty/partially filled.(Detect the level of liquid in the bottle)
+# Problem definition:-Design a semi-automatic Composting machine, which is able 
+to do Composting process, it should be static and user-friendly.it should have provision to add soil and organic waste.and it should hold the organic wasteand  cut the organic materials and mix the cut materials with soil. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 5000 and it should work for 3 hours 
+continuously. Machine should indicate the user after process is completed. 
 
 
  Question and answer
