@@ -45,7 +45,8 @@ Advantages of Composting machine:
 *The internal mixing blades automatically stop when compost removal door is opened.
 
 
-# Problem definition:-Design a semi-automatic Composting machine, which is able 
+# Problem definition:-
+Design a semi-automatic Composting machine, which is able 
 to do Composting process, it should be static and user-friendly.it should have provision to add soil and organic waste.and it should hold the organic wasteand  cut the organic materials and mix the cut materials with soil. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 5000 and it should work for 3 hours 
 continuously. Machine should indicate the user after process is completed. 
 
