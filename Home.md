@@ -5,7 +5,7 @@ Compost making and dispensing
 
 compost -decayed organic material used as a fertilizer for growing plants.
 
-#Composting machine - A composting machine is a contrivance which facilitates composting. Composting is essentially a biological activity wherein micro organisms break down complex organic substances to simpler ones thereby recycling them for use by plants and other organisms in the soil.
+## Composting machine - A composting machine is a contrivance which facilitates composting. Composting is essentially a biological activity wherein micro organisms break down complex organic substances to simpler ones thereby recycling them for use by plants and other organisms in the soil.
 
 The entire composting process is natural & biological. The decomposition is done by our special microbes / micro-organisms which thrive in high temperature as well as in high acidic or salty atmosphere.
 
