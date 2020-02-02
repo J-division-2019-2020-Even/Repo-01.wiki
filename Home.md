@@ -1,4 +1,4 @@
-Agri mechanization:-
+# Agri mechanization-
 
 introduction- Mechanised agriculture is the process of using agricultural machinery to mechanise the work of agriculture, greatly increasing farm worker productivity.
 Compost making and dispensing
