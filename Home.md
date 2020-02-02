@@ -24,7 +24,7 @@ The compost that is formed as a result of the above process has to be removed on
 2 Heater
 3 Moisture and Heat sensor
 
-Existing compost making machines-
+# Existing compost making machines-
 WEMI-4000:
 Ohio University  became the  university  with the largest in-vessel compost facility in the United States with The Wright Environmental   Management,   Inc.   WEMI-4000   that   was installed in 2009. A2 ton in-vessel composting system, The tunnel  inside  the  system  is  controlled  for  air  supply  and temperature, a supply and exhaust fan and an air circulation shows  that  Composting  material  moves  through  a  set  of spinners that act to invert, homogenize, agitate and stack the material into the next zone. water will be added to the mix during  material  cross-mixing  if  needed  to  raise  moisture levels to the desired levels Material remains in the second tone for an additional r of days equivalent to the retention time in zone (7 days in Zone l and 7 days in Zone 2 equals 14 retention   days)   while   significant   stabilization   happens through  control  of  air  supply. Water and  temperaturethe best temperature range for composting organic waste in this system  is  50  degrees  Celsius  to  65  degrees  Celsius.  Any moisture  that drains  out  of the composting material flows into the pl that run along the base of the tunnel and from the plenums to sump boxes through pipes located at the sides of the tunnel. Leach ate is pumped back on to the composting material from the sump box through pipe locate at sum box.
 ![](https://images.app.goo.gl/7nKavbRun7tagjkf8)
