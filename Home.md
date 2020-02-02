@@ -28,6 +28,9 @@ Existing compost making machines-
 WEMI-4000:
 Ohio University  became the  university  with the largest in-vessel compost facility in the United States with The Wright Environmental   Management,   Inc.   WEMI-4000   that   was installed in 2009. A2 ton in-vessel composting system, The tunnel  inside  the  system  is  controlled  for  air  supply  and temperature, a supply and exhaust fan and an air circulation shows  that  Composting  material  moves  through  a  set  of spinners that act to invert, homogenize, agitate and stack the material into the next zone. water will be added to the mix during  material  cross-mixing  if  needed  to  raise  moisture levels to the desired levels Material remains in the second tone for an additional r of days equivalent to the retention time in zone (7 days in Zone l and 7 days in Zone 2 equals 14 retention   days)   while   significant   stabilization   happens through  control  of  air  supply. Water and  temperaturethe best temperature range for composting organic waste in this system  is  50  degrees  Celsius  to  65  degrees  Celsius.  Any moisture  that drains  out  of the composting material flows into the pl that run along the base of the tunnel and from the plenums to sump boxes through pipes located at the sides of the tunnel. Leach ate is pumped back on to the composting material from the sump box through pipe locate at sum box.
 ![](https://images.app.goo.gl/7nKavbRun7tagjkf8)
+
+
+
 *Ridan  Composter  :
 The  Ridan  food  composter  uses  natural ingredients and processes to create a warm environment in which  food  waste  (nitrogen)  and  wood  (carbon)    can  mix with air and water. Unlike other composters, all this happens without  the  need  for  electricity,  making  your  Ridan  cheap and  easy  to  use Fig-3.  shows  that  heat  is  created  when micro-organisms, (including bacteria and fungi) break down the  organic  matter,  bio  food  waste  and  wood.  The  heat attracts even more hyper active microbes. Which make the composting  process  quick  and  efficient.  This  creates  the perfect composting condition. The food waste needs to stay inside the composter for a minimum of two weeks before it can be removed from the composter. Depending upon what sort  of food  is  being  composted  it  may  be  ready  to  spread straight  onto  the  garden.  However,  it  is  usually best  to mature the compost for 2-3 months in a maturation Box.
 Some of composting machines:-
@@ -40,6 +43,14 @@ Advantages of Composting machine:
 *It occupies small floor space.
 *It has effective power control systems.
 *The internal mixing blades automatically stop when compost removal door is opened.
+
+
+# Problem definition:-Design a semi-automatic bottle capping machine, which is able 
+to do accurate and hygienic capping process, it should be portable and user-friendly. Machine 
+must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 
+litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours 
+continuously. Machine should indicate the user after capping process is completed and should not 
+do capping in case if bottle is empty/partially filled.(Detect the level of liquid in the bottle)
 
 
  Question and answer
