@@ -29,7 +29,6 @@ The compost that is formed as a result of the above process has to be removed on
 
 Ohio University  became the  university  with the largest in-vessel compost facility in the United States with The Wright Environmental   Management,   Inc.   WEMI-4000   that   was installed in 2009. A2 ton in-vessel composting system, The tunnel  inside  the  system  is  controlled  for  air  supply  and temperature, a supply and exhaust fan and an air circulation shows  that  Composting  material  moves  through  a  set  of spinners that act to invert, homogenize, agitate and stack the material into the next zone. water will be added to the mix during  material  cross-mixing  if  needed  to  raise  moisture levels to the desired levels Material remains in the second tone for an additional r of days equivalent to the retention time in zone (7 days in Zone l and 7 days in Zone 2 equals 14 retention   days)   while   significant   stabilization   happens through  control  of  air  supply. Water and  temperaturethe best temperature range for composting organic waste in this system  is  50  degrees  Celsius  to  65  degrees  Celsius.  Any moisture  that drains  out  of the composting material flows into the pl that run along the base of the tunnel and from the plenums to sump boxes through pipes located at the sides of the tunnel. Leach ate is pumped back on to the composting material from the sump box through pipe locate at sum box.
 
-https://woub.org/2018/11/07/food-waste-that-doesnt-go-to-waste/
 
 
 
@@ -78,8 +77,8 @@ Question and answer
 | 03. | Will the input waste include dry or wet waste? | Both | Objective |
 | 04. | Machine should be fixed or portable? | Fixed | Objective |
 | 05. | How much should the machine cost? | Rs. 5000 | Constraint |
-| 06. | What should be the dimensions of the machine? |  5*5*5 cubic feet| Constraint |
-| 07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
+| 06. | What should be the dimensions of the machine? |  5×5×5 cubic feet| Constraint |
+|07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
 | 08. | Should there be an indication after the process is completed? |	Yes | Objective |
 | 09. | Which materials should be used?	| The materials used should have light weight. | Objective |
 | 10. | Do you require a battery backup? | No | Objective |
@@ -93,7 +92,7 @@ Question and answer
 | 01. | Time of operation | It should at least function for 3 hours continuously |
 | 02. | Materials to be used | The materials used should have light weight |
 | 03. | Cost | The machine should be constructed with minimum budget |
-| 04. | Dimension |5*5*5 |
+| 04. | Dimension |5×5×5 |
 
 **1.3 Identifying Client's Objectives**
 
