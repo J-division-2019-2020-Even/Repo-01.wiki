@@ -140,10 +140,11 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
  
 **2.2Function Tree**
 
-| Cutting | Storing | Preparation |
-| ------- | ------- | ----------- |
-| Cut the organic materials | Holding Compost | Dispensing |
-| Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
+![IMG-20200203-WA0057](https://user-images.githubusercontent.com/59859793/73672221-8106bb80-46d2-11ea-9a00-c88e3440ff62.jpg)
+
+**2.3 Function Clustering**
+
+![PicsArt_02-03-10 04 23](https://user-images.githubusercontent.com/59859793/73672228-83691580-46d2-11ea-9d68-7126f8e0fe80.jpg)
 
 _2.3.1 Sub Systems identified_
 1. Cutting 
@@ -152,8 +153,8 @@ _2.3.1 Sub Systems identified_
 
 **2.4 Morphological Chart**
 
-|   | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
-| - | --------- | ------ | ------ | ------ | ------ |
+|   | Functions | Mean 1 | Mean 2 | Mean 3 | 
+| - | --------- | ------ | ------ | ------ | 
 | 1. | Cutting |  Rotating blades ![IMG_20200203_211619](https://user-images.githubusercontent.com/59859793/73667834-e8207200-46ca-11ea-97e2-c01843bb8e0d.jpg)| Rotating cylindrical wheels. ![IMG_20200203_211347](https://user-images.githubusercontent.com/59859793/73667827-e48ceb00-46ca-11ea-9948-0438a471922f.jpg) | Organic waste shredding machine. ![PicsArt_02-03-09 01 41](https://user-images.githubusercontent.com/59859793/73666328-a55d9a80-46c8-11ea-8c95-c527ebd588b3.jpg) |
 | 2. | Mixing | Shaking chamber. ![PicsArt_02-03-09 26 46](https://user-images.githubusercontent.com/59859793/73669566-acd37280-46cd-11ea-94e8-6972fbe94830.jpg) | Manual ![IMG_20200203_212909](https://user-images.githubusercontent.com/59859793/73669826-253a3380-46ce-11ea-84e8-5a5b24e6db20.jpg) | Blades ![IMG_20200203_213038](https://user-images.githubusercontent.com/59859793/73669346-4c443580-46cd-11ea-8823-0703f2574f6f.jpg)|
 | 3. | Removing the water content | Heating using heater.![IMG-20200203-WA0062](https://user-images.githubusercontent.com/59859793/73669696-e906d300-46cd-11ea-8a9e-df3a777c2b3b.jpg) | Drying under sun.![IMG_20200203_213335](https://user-images.githubusercontent.com/59859793/73669349-4e0df900-46cd-11ea-9153-be1d56ab2732.jpg) | Incandescent bulb. ![IMG_20200203_213555](https://user-images.githubusercontent.com/59859793/73669355-4f3f2600-46cd-11ea-9eb1-27d1e45e66f9.jpg) |
