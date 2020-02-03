@@ -29,11 +29,16 @@ The compost that is formed as a result of the above process has to be removed on
 
 Ohio University  became the  university  with the largest in-vessel compost facility in the United States with The Wright Environmental   Management,   Inc.   WEMI-4000   that   was installed in 2009. A2 ton in-vessel composting system, The tunnel  inside  the  system  is  controlled  for  air  supply  and temperature, a supply and exhaust fan and an air circulation shows  that  Composting  material  moves  through  a  set  of spinners that act to invert, homogenize, agitate and stack the material into the next zone. water will be added to the mix during  material  cross-mixing  if  needed  to  raise  moisture levels to the desired levels Material remains in the second tone for an additional r of days equivalent to the retention time in zone (7 days in Zone l and 7 days in Zone 2 equals 14 retention   days)   while   significant   stabilization   happens through  control  of  air  supply. Water and  temperaturethe best temperature range for composting organic waste in this system  is  50  degrees  Celsius  to  65  degrees  Celsius.  Any moisture  that drains  out  of the composting material flows into the pl that run along the base of the tunnel and from the plenums to sump boxes through pipes located at the sides of the tunnel. Leach ate is pumped back on to the composting material from the sump box through pipe locate at sum box.
 
+![IMG_20200203_235643](https://user-images.githubusercontent.com/59859793/73679712-f7aab580-46e0-11ea-89e2-3a0a4027ec42.jpg)
+
 
 
 
 # Radian composter :
 The  Ridan  food  composter  uses  natural ingredients and processes to create a warm environment in which  food  waste  (nitrogen)  and  wood  (carbon)    can  mix with air and water. Unlike other composters, all this happens without  the  need  for  electricity,  making  your  Ridan  cheap and  easy  to  use Fig-3.  shows  that  heat  is  created  when micro-organisms, (including bacteria and fungi) break down the  organic  matter,  bio  food  waste  and  wood.  The  heat attracts even more hyper active microbes. Which make the composting  process  quick  and  efficient.  This  creates  the perfect composting condition. The food waste needs to stay inside the composter for a minimum of two weeks before it can be removed from the composter. Depending upon what sort  of food  is  being  composted  it  may  be  ready  to  spread straight  onto  the  garden.  However,  it  is  usually best  to mature the compost for 2-3 months in a maturation Box.
+
+![IMG-20200203-WA0077](https://user-images.githubusercontent.com/59859793/73679716-f8434c00-46e0-11ea-82ad-1ef8f53e1dd1.jpg)
+
 Some of composting machines:-
 https://www.youtube.com/watch?v=_85hMSlIf6s https://www.youtube.com/watch?v=lXVXb7rp7HU https://www.youtube.com/watch?v=aPIdtDkVp6g https://i.ytimg.com/an_webp/NgGAJmPUuWk/mqdefault_6s.webp?du=3000&sqp=CJjatPEF&rs=AOn4CLC-AlxyyNm2Jv2jicKHvuXTm3SXbQ https://www.youtube.com/watch?v=zPtfJ3w2Yv0
 
@@ -191,3 +196,41 @@ Table 7: Assigned weights to objectives
 | 3. | Static | 5 |
 | 4. | Cost | 5 |
 | 5. | Easy to use | 6 | 
+
+_2.6.2 Pugh Chart_
+
+| Objectives | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+| ---------- | --------- | --------- | --------- | --------- |
+| Semi-automatic | Datum | + | + | + |
+| User friendly | Datum | ++ | + | ++ |
+| Static | Datum | + | + | + |
+| Cost | Datum | + | - | - |
+| Ease of use | Datum | + | + | + |
+| + Score | 0 | 40 | 28 | 36 |
+| - Score | 0 | 0 | -4 | -4 |
+| Total | 0 | 40 | 24 | 32 |
+
+_2.6.3 Justification_
+
+| Concepts | Objectives | Score Given | Justification |
+| -------- | ---------- | ----------- | ------------- |
+| Concept 1 | Semi automatic | Datum | Depends on user input |
+|   | | User friendly | Datum | Work efficiently |
+|   | Static | Datum | It is static |
+|   | Cost | Datum | Materials are not that costly |
+|   | Ease of use | Datum |  Easy to operate. |
+| Concept 2 | Semi automatic | + | It depends mostly on user input. |
+|   | User friendly | ++ | It can compost organic waste materials easily and efficiently. |
+|   | Static | + | It is static and light weight. |
+|   | Cost | + | It is not costly and can be afforded at a low cost. |
+|   | Ease of use | + | Machine can be operated very easily. |
+| Concept 3 | Semi automatic | + | Depends mostly on user input. |
+|   | User friendly | + It can compost organic waste. |
+|   | Static | + | It is static. |
+|   | Cost | - | It is quite costly. |
+|   | Ease of use | + | Can be operated easily. |
+| Concept 4 | Semi automatic | + | It depends mostly on user input. |
+|   | User friendly | ++ | Can efficiently compost organic waste materials. |
+|   | Static | + | It is static. |
+|   | Cost | Due to the presence of shredding machine, it is costly. |
+|   | Ease of use | + | Easy to operate. |
