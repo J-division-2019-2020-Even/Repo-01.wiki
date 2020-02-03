@@ -173,7 +173,7 @@ _2.5.1 Concept 1_
 
 _2.5.2 Concept 2_
 
-![IMG_20200204_000111](https://user-images.githubusercontent.com/59859793/73680020-89b2be00-46e1-11ea-8c3c-76c9f0c11b92.jpg)
+![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681448-5cb3da80-46e4-11ea-93c9-c4fb4c38d491.jpg)
 
 _2.5.3 Concept 3_
 
