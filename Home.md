@@ -154,7 +154,7 @@ _2.3.1 Sub Systems identified_
 
 |   | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 | - | --------- | ------ | ------ | ------ | ------ |
-| 1. | Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
+| 1. | Cutting |  Rotating blades | Rotating cylindrical wheels. | Organic waste shredding machine. ![PicsArt_02-03-09 01 41](https://user-images.githubusercontent.com/59859793/73666328-a55d9a80-46c8-11ea-8c95-c527ebd588b3.jpg) |
 | 2. | Mixing | Shaking chamber. | Manual | Blades |
 | 3. | Removing the water content | Heating using heater. | Drying under sun. | Incandescent bulb. |
 | 3. | Indication of completion of process | Lights | Beeping sound | Machine stops |
