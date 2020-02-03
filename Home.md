@@ -149,7 +149,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
 _2.3.1 Sub Systems identified_
 1. Cutting 
 2. Storing
-3. Preparation
+3. Interface unit
 
 **2.4 Morphological Chart**
 
