@@ -53,8 +53,20 @@ continuously. Machine should indicate the user after process is completed.
 
 # References-
 Compost: https://en.wikipedia.org/wiki/Compost
+
 https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.eecs.ucf.edu/seniordesign/sp2016fa2016/g17/docs/SD1%2520Report.pdf&ved=2ahUKEwj49ZTPybXnAhWbyzgGHeTcBaoQFjAVegQICxAB&usg=AOvVaw0RvRy2wLxyOKTNtf4ULrnX
- Question and answer
+ 
+
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Attachments/Academics/PDF/UDP/COE/Dept/ME/CP/Design-Compost-Machine.pdf&ved=2ahUKEwj7w7L_ybXnAhV5zzgGHXRHD8EQFjAQegQIBxAJ&usg=AOvVaw0Ny03sJukC9m9P9sdtxpSU
+
+
+
+
+
+
+
+Question and answer
+
 
 | Sl No. | Question | Answer | Objective/Function/Constraint |
 | ------ | -------- | ------ | ----------------------------- |
