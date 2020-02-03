@@ -159,3 +159,33 @@ _2.3.1 Sub Systems identified_
 | 2. | Mixing | Shaking chamber. ![PicsArt_02-03-09 26 46](https://user-images.githubusercontent.com/59859793/73669566-acd37280-46cd-11ea-94e8-6972fbe94830.jpg) | Manual ![IMG_20200203_212909](https://user-images.githubusercontent.com/59859793/73669826-253a3380-46ce-11ea-84e8-5a5b24e6db20.jpg) | Blades ![IMG_20200203_213038](https://user-images.githubusercontent.com/59859793/73669346-4c443580-46cd-11ea-8823-0703f2574f6f.jpg)|
 | 3. | Removing the water content | Heating using heater.![IMG-20200203-WA0062](https://user-images.githubusercontent.com/59859793/73669696-e906d300-46cd-11ea-8a9e-df3a777c2b3b.jpg) | Drying under sun.![IMG_20200203_213335](https://user-images.githubusercontent.com/59859793/73669349-4e0df900-46cd-11ea-9153-be1d56ab2732.jpg) | Incandescent bulb. ![IMG_20200203_213555](https://user-images.githubusercontent.com/59859793/73669355-4f3f2600-46cd-11ea-9eb1-27d1e45e66f9.jpg) |
 | 3. | Indication of completion of process | Lights | Beeping sound | Machine stops |
+
+**2.5 Concept Generation**
+
+_2.5.1 Concept 1_
+
+![IMG_20200203_221823](https://user-images.githubusercontent.com/59859793/73673131-24a49b80-46d4-11ea-95ec-f88e0ffca240.jpg)
+
+_2.5.2 Concept 2_
+
+![Screenshot_2020-02-03-20-27-23-092_com whatsapp](https://user-images.githubusercontent.com/59859793/73672488-f5415f00-46d2-11ea-832f-c84fe6027d35.jpg)
+
+_2.5.3 Concept 3_
+
+![IMG_20200203_221839](https://user-images.githubusercontent.com/59859793/73673153-2a9a7c80-46d4-11ea-8d40-25353046fdd5.jpg)
+
+_2.5.4 Concept 4_
+
+![PicsArt_02-03-10 24 18](https://user-images.githubusercontent.com/59859793/73673169-3423e480-46d4-11ea-86b5-514df5f19650.jpg)
+
+**2.6 Concept Selection**
+
+_2.6.1 Weightage to objective_
+                                    Table 7: Assigned weights to objectives
+                                     | Sl No. | Objectives | Weightages |
+                                     | ------ | ---------- | ---------- |
+                                     | 1. | Semi- automatic | 9 |
+                                     | 2. | User friendly | 8 |
+                                     | 3. | Static | 5 |
+                                     | 4. | Cost | 5 |
+                                     | 5. | Easy to use | 6 | 
