@@ -67,7 +67,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
 
 
 
-Question and answer
+**1.1 Question and Answer**
 
 
 | Sl No. | Question | Answer | Objective/Function/Constraint |
@@ -104,7 +104,7 @@ Question and answer
 | 04. | Machine should be static. |
 | 05. | There should be an indication after the process is completed. |
 
-**Identify Constraints**
+**1.4 Identify Constraints**
 
 | Sl No. | Constraints |
 | ------ | ----------- |
@@ -117,24 +117,44 @@ Question and answer
 
 | Sl No. | Functions |
 | ------ | --------- |
+| 01. | Cutting the waste materials. | 
+| 02. | Provision to add soil. |
+| 03. | Mixing the cut materials and soil. |
+| 04. | Removing the water content present. |
+| 05. | Provision to give out the product. |
+ 
+
+**# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE**
+
+**2.1 Establishing Functions**
+
+| Sl No. | Functions |
+| ------ | --------- |
 | 01. | Provision for putting the waste materials. |
 | 02. | Holding the waste materials. |
 | 03. | Cutting the waste materials. | 
 | 04. | Provision to add soil. |
 | 05. | Mixing the cut materials and soil. |
-| 06. | Provision to give out the product. |
+| 06. | Removing the water content present. |
+| 07. | Provision to give out the product. |
  
-**Function Tree**
+**2.2Function Tree**
 
 | Cutting | Storing | Preparation |
 | ------- | ------- | ----------- |
 | Cut the organic materials | Holding Compost | Dispensing |
 | Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
 
-**Morphological Chart**
+_2.3.1 Sub Systems identified_
+1. Cutting 
+2. Storing
+3. Preparation
+
+**2.4 Morphological Chart**
 
 |   | Functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
 | - | --------- | ------ | ------ | ------ | ------ |
 | 1. | Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
 | 2. | Mixing | Shaking chamber. | Manual | Blades |
+| 3. | Removing the water content | Heating using heater. | Drying under sun. | Incandescent bulb. |
 | 3. | Indication of completion of process | Lights | Beeping sound | Machine stops |
