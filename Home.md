@@ -168,7 +168,7 @@ _2.5.1 Concept 1_
 
 _2.5.2 Concept 2_
 
-![Screenshot_2020-02-03-20-27-23-092_com whatsapp](https://user-images.githubusercontent.com/59859793/73672488-f5415f00-46d2-11ea-832f-c84fe6027d35.jpg)
+![IMG-20200203-WA0048](https://user-images.githubusercontent.com/59859793/73674268-28d1b880-46d6-11ea-9454-65a29d152e81.jpg)
 
 _2.5.3 Concept 3_
 
@@ -181,7 +181,9 @@ _2.5.4 Concept 4_
 **2.6 Concept Selection**
 
 _2.6.1 Weightage to objective_
+
 Table 7: Assigned weights to objectives
+
 | Sl No. | Objectives | Weightages |
 | ------ | ---------- | ---------- |
 | 1. | Semi- automatic | 9 |
