@@ -77,12 +77,12 @@ Question and answer
 | 03. | Will the input waste include dry or wet waste? | Both | Objective |
 | 04. | Machine should be fixed or portable? | Fixed | Objective |
 | 05. | How much should the machine cost? | Rs. 5000 | Constraint |
-| 06. | What should be the dimensions of the machine? |  | Constraint |
-| 07. | What can be the maximum weight of the machine?	|  | Constraint |
+| 06. | What should be the dimensions of the machine? |  5*5*5 cubic feet| Constraint |
+| 07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
 | 08. | Should there be an indication after the process is completed? |	Yes | Objective |
 | 09. | Which materials should be used?	| The materials used should have light weight. | Objective |
 | 10. | Do you require a battery backup? | No | Objective |
-| 11. | How much volume should it be able to contain? |  | Objective |
+| 11. | How much volume should it be able to contain? | 25 cubic feet| Objective |
 | 12. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
 
 **1.2 Basic Survey and requirements**
@@ -92,7 +92,7 @@ Question and answer
 | 01. | Time of operation | It should at least function for 3 hours continuously |
 | 02. | Materials to be used | The materials used should have light weight |
 | 03. | Cost | The machine should be constructed with minimum budget |
-| 04. | Dimension | |
+| 04. | Dimension |5*5*5 |
 
 **1.3 Identifying Client's Objectives**
 
