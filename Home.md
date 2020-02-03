@@ -122,14 +122,3 @@ continuously. Machine should indicate the user after process is completed.
 | 1. | Cutting | Organic waste shredding machine. | Rotating blades | Rotating cylindrical wheels. |
 | 2. | Mixing | Shaking chamber. | Manual | Blades |
 | 3. | Indication of completion of process | Lights | Beeping sound | Machine stops |
-
-**Assignment 1**
-Write a program in the Arduino IDE to control DC motor direction based on IR sensor input.
-
-![IMG-20200131-WA0006](https://user-images.githubusercontent.com/59859793/73516183-9a331200-441d-11ea-9cc0-c2a28e874949.jpg)
-
-**Assignment 2**
-Write a program in the Arduino IDE to control DC motor direction based on keyboard input.
-
-![IMG-20200131-WA0005](https://user-images.githubusercontent.com/59859793/73516585-e92d7700-441e-11ea-8ff4-0957bd758202.jpg)
- 
