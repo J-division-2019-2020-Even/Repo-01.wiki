@@ -181,11 +181,11 @@ _2.5.4 Concept 4_
 **2.6 Concept Selection**
 
 _2.6.1 Weightage to objective_
-                                    Table 7: Assigned weights to objectives
-                                     | Sl No. | Objectives | Weightages |
-                                     | ------ | ---------- | ---------- |
-                                     | 1. | Semi- automatic | 9 |
-                                     | 2. | User friendly | 8 |
-                                     | 3. | Static | 5 |
-                                     | 4. | Cost | 5 |
-                                     | 5. | Easy to use | 6 | 
+Table 7: Assigned weights to objectives
+| Sl No. | Objectives | Weightages |
+| ------ | ---------- | ---------- |
+| 1. | Semi- automatic | 9 |
+| 2. | User friendly | 8 |
+| 3. | Static | 5 |
+| 4. | Cost | 5 |
+| 5. | Easy to use | 6 | 
