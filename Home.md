@@ -53,37 +53,7 @@ continuously. Machine should indicate the user after process is completed.
 
 # References-
 Compost: https://en.wikipedia.org/wiki/Compost
-Masters, Gilbert M. (1997). Introduction to Environmental Engineering and Science. Prentice Hall. ISBN 9780131553842.
- "Composting for the Homeowner - University of Illinois Extension". Web.extension.illinois.edu. Retrieved 18 July 2013.
- "Composting for the Homeowner -Materials for Composting". uiuc.edu. Archived from the original on 25 December 2009. Retrieved 13 April 2010.
- Lal, Rattan (30 November 2003). "Composting". Pollution a to Z. 1.
- Tilley, Elizabeth; Ulrich, Lukas; Lüthi, Christoph; Reymond, Philippe; Zurbrügg, Chris (2014). "Septic tanks". Compendium of Sanitation Systems and Technologies (2nd ed.). Duebendorf, Switzerland: Swiss Federal Institute of Aquatic Science and Technology (Eawag). ISBN 978-3-906484-57-0.
- Haug, Roger (23 July 1993). The Practical Handbook of Compost Engineering. CRC Press. ISBN 9780873713733. Retrieved 26 October 2015.
- Klickitat County WA, USA Compost Mix Calculator Archived 17 November 2011 at the Wayback Machine
- "Chapter 1, The Decomposition Process". aggie-horticulture.tamu.edu. Retrieved 11 July 2016.
- "How to Make Compost at Home". asthegardenturns.com. Retrieved 11 July 2016.
- "Composting - Compost Microorganisms". Cornell University. Retrieved 6 October 2010.
- "The Rapid Compost Method by Robert Raabe, Professor of Plant Pathology, Berkeley" (PDF). Retrieved 21 December 2017.
- Dougherty, Mark. (1999). Field Guide to On-Farm Composting. Ithaca, New York: Natural Resource, Agriculture, and Engineering Service.
- Domingo, J. L.; Nadal, M. (August 2012). "Domestic waste composting facilities: a review of human health risks". Environment International. 35 (2): 382–9. doi:10.1016/j.envint.2008.07.004. PMID 18701167.
- Stockholm Environment Institute - EcoSanRes - Guidelines on the Use of Urine and Feces in Crop Production
- DavidWolfe.com (14 February 2017). "This Natural Fertilizer Deters Pests, Kills Weeds & Makes Your Garden Grow Like Crazy!". David Avocado Wolfe. Retrieved 21 November 2019.
- EPA,OSWER,ORCR, US (16 April 2013). "Reduce, Reuse, Recycle - US EPA" (PDF). US EPA. Retrieved 21 December 2017.
- Morel, P.; Guillemain, G. (2004). "Assessment of the possible phytotoxicity of a substrate using an easy and representative biotest". Acta Horticulturae (644): 417–423. doi:10.17660/ActaHortic.2004.644.55.
- Itävaara et al. Compost maturity - problems associated with testing. in Proceedings of Composting. Innsbruck Austria 18-21.10.2000
- Aslam DN, et al. (2008). "Development of models for predicting carbon mineralization and associated phytotoxicity in compost-amended soil". Bioresour Technol. 99 (18): 8735–8741. doi:10.1016/j.biortech.2008.04.074. PMID 18585031.
- "The Effect of Lignin on Biodegradability - Cornell Composting". cornell.edu.
- Bahramisharif, Amirhossein; Rose, Laura E. (2019). "Efficacy of biological agents and compost on growth and resistance of tomatoes to late blight". Planta. 249 (3): 799–813. doi:10.1007/s00425-018-3035-2. ISSN 1432-2048. PMID 30406411.
- "Paper on Invasive European Worms". 21 January 2009. Retrieved 22 February 2009.
- Stenström, T.A., Seidu, R., Ekane, N., Zurbrügg, C. (2011). Microbial exposure and health assessments in sanitation technologies and systems - EcoSanRes Series, 2011-1. Stockholm Environment Institute (SEI), Stockholm, Sweden, page 88
- Diener, Stefan; Studt Solano, Nandayure M.; Roa Gutiérrez, Floria; Zurbrügg, Christian; Tockner, Klement (2011). "Biological Treatment of Municipal Organic Waste using Black Soldier Fly Larvae". Waste and Biomass Valorization. 2 (4): 357–363. doi:10.1007/s12649-011-9079-1. ISSN 1877-2641.
- Booth, Donald C.; Sheppard, Craig (1 April 1984). "Oviposition of the Black Soldier Fly, Hermetia illucens (Diptera: Stratiomyidae): Eggs, Masses, Timing, and Site Characteristics". Environmental Entomology. 13 (2): 421–423. doi:10.1093/ee/13.2.421. ISSN 0046-225X.
- Lalander, Cecilia; Diener, Stefan; Magri, Maria Elisa; Zurbrügg, Christian; Lindström, Anders; Vinnerås, Björn (2013). "Faecal sludge management with the larvae of the black soldier fly (Hermetia illucens) — From a hygiene aspect". Science of the Total Environment. 458–460: 312–318. doi:10.1016/j.scitotenv.2013.04.033. PMID 23669577.
- Banks, Ian J.; Gibson, Walter T.; Cameron, Mary M. (1 January 2014). "Growth rates of black soldier fly larvae fed on fresh human faeces and their implication for improving sanitation". Tropical Medicine & International Health. 19 (1): 14–22. doi:10.1111/tmi.12228. ISSN 1365-3156. PMID 24261901.
- Lalander, Cecilia; Nordberg, Åke; Vinnerås, Björn (2018). "A comparison in product-value potential in four treatment strategies for food waste and faeces – assessing composting, fly larvae composting and anaerobic digestion". GCB Bioenergy. 10 (2): 84–91. doi:10.1111/gcbb.12470. ISSN 1757-1707.
- Li, Qing; Zheng, Longyu; Cai, Hao; Garza, E.; Yu, Ziniu; Zhou, Shengde (2011). "From organic waste to biodiesel: Black soldier fly, Hermetia illucens, makes it feasible". Fuel. 90 (4): 1545–1548. doi:10.1016/j.fuel.2010.11.016.
- "E". Bio-Conversion of Putrescent Waste. ESR International. Archived from the original on 16 May 2016. Retrieved 17 April 2015.
-
+https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.eecs.ucf.edu/seniordesign/sp2016fa2016/g17/docs/SD1%2520Report.pdf&ved=2ahUKEwj49ZTPybXnAhWbyzgGHeTcBaoQFjAVegQICxAB&usg=AOvVaw0RvRy2wLxyOKTNtf4ULrnX
  Question and answer
 
 | Sl No. | Question | Answer | Objective/Function/Constraint |
