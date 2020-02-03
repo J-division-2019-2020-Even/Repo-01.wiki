@@ -37,6 +37,8 @@ The  Ridan  food  composter  uses  natural ingredients and processes to create a
 Some of composting machines:-
 https://www.youtube.com/watch?v=_85hMSlIf6s https://www.youtube.com/watch?v=lXVXb7rp7HU https://www.youtube.com/watch?v=aPIdtDkVp6g https://i.ytimg.com/an_webp/NgGAJmPUuWk/mqdefault_6s.webp?du=3000&sqp=CJjatPEF&rs=AOn4CLC-AlxyyNm2Jv2jicKHvuXTm3SXbQ https://www.youtube.com/watch?v=zPtfJ3w2Yv0
 
+
+
 Advantages of Composting machine:
 *It is fast in processing.
 *It is fully automatic.
@@ -59,6 +61,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=http://www.eecs.ucf.edu/sen
 
 https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Attachments/Academics/PDF/UDP/COE/Dept/ME/CP/Design-Compost-Machine.pdf&ved=2ahUKEwj7w7L_ybXnAhV5zzgGHXRHD8EQFjAQegQIBxAJ&usg=AOvVaw0Ny03sJukC9m9P9sdtxpSU
 
+https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwjvr7r_ybXnAhXRIysKHTpmDkkYABAIGgJzZg&ae=1&ohost=www.google.com&cid=CAESQOD2YOsEx6B1Y6_WIkAqWLsLq3Pk6ZomB39knY7lIZJ134en6JUPgVa7fvPd-tRuG5pR2FZZkF3sKEoCu050oSU&sig=AOD64_0vowrbIUGjkDh7OR_3ELVagYT9Ng&q&adurl=http://www.zapmeta.co.in/ws?q%3Dwaste%2520composting%2520machine%26asid%3Dzm_in_010_004%26abt%3D1%26mt%3Db%26nw%3Dg%26de%3Dm%26ap%3D1o1%26kid%3Dkwd-57057371434%26aid%3D14456977459%26gclid%3DCj0KCQiApt_xBRDxARIsAAMUMu8rGft7qZOonWZ1p2dUAm3XpkK7B12XAtwKFQTIBXwrUMMbIxBfqHAaAntZEALw_wcB&ved=2ahUKEwj7w7L_ybXnAhV5zzgGHXRHD8EQ0Qx6BAgQEAE
 
 
 
