@@ -83,7 +83,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
 | 04. | Machine should be fixed or portable? | Fixed | Objective |
 | 05. | How much should the machine cost? | Rs. 5000 | Constraint |
 | 06. | What should be the dimensions of the machine? |  5×5×5 cubic feet| Constraint |
-|07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
+| 07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
 | 08. | Should there be an indication after the process is completed? |	Yes | Objective |
 | 09. | Which materials should be used?	| The materials used should have light weight. | Objective |
 | 10. | Do you require a battery backup? | No | Objective |
@@ -173,7 +173,7 @@ _2.5.1 Concept 1_
 
 _2.5.2 Concept 2_
 
-![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681448-5cb3da80-46e4-11ea-93c9-c4fb4c38d491.jpg)
+![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681785-14e18300-46e5-11ea-9b0c-7a82b6c31736.jpg)
 
 _2.5.3 Concept 3_
 
