@@ -143,7 +143,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
 | 06. | Removing the water content present. |
 | 07. | Provision to give out the product. |
  
-**2.2Function Tree**
+**2.2 Function Tree**
 
 ![IMG-20200203-WA0057](https://user-images.githubusercontent.com/59859793/73672221-8106bb80-46d2-11ea-9a00-c88e3440ff62.jpg)
 
@@ -173,7 +173,7 @@ _2.5.1 Concept 1_
 
 _2.5.2 Concept 2_
 
-![IMG-20200203-WA0048](https://user-images.githubusercontent.com/59859793/73674268-28d1b880-46d6-11ea-9454-65a29d152e81.jpg)
+![IMG_20200204_000111](https://user-images.githubusercontent.com/59859793/73680020-89b2be00-46e1-11ea-8c3c-76c9f0c11b92.jpg)
 
 _2.5.3 Concept 3_
 
