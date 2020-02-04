@@ -1,7 +1,6 @@
-# Problem definition:-
-
 # Need statement:
  To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease  costs.
+
 **1.1 Question and Answer**
 
 
@@ -9,25 +8,21 @@
 | ------ | -------- | ------ | ----------------------------- |
 | 01. | Should the machine be automatic or manual? | It should be semi-automatic. | Objective |
 | 02. | Should the machine be user friendly? | Yes | Objective |
-| 03. | Will the input waste include dry or wet waste? | Both | Objective |
+| 03. | Will the input waste include dry or wet waste? | Dry waste | Objective |
 | 04. | Machine should be fixed or portable? | Fixed | Objective |
 | 05. | How much should the machine cost? | Rs. 5000 | Constraint |
-| 06. | What should be the dimensions of the machine? |  5×5×5 cubic feet| Constraint |
-| 07. | What can be the maximum weight of the machine?	|3kg  | Constraint |
-| 08. | Should there be an indication after the process is completed? |	Yes | Objective |
-| 09. | Which materials should be used?	| The materials used should have light weight. | Objective |
-| 10. | Do you require a battery backup? | No | Objective |
-| 11. | How much volume should it be able to contain? | 25 cubic feet| Objective |
-| 12. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
+| 06. | What should be the dimensions of the machine? |  (2x2x2) cubic feet| Constraint |
+| 07. | Should there be an indication after the process is completed? |	Yes | Objective |
+| 08. | Do you require a battery backup? | No | Objective |
+| 09. | How much volume should it be able to contain? |  cubic feet| Objective |
+| 10. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
 
 **1.2 Basic Survey and requirements**
 
 |   | Observations from survey | Requirements |
 | - | ------------------------ | ------------ |
-| 01. | Time of operation | It should at least function for 3 hours continuously |
-| 02. | Materials to be used | The materials used should have light weight |
-| 03. | Cost | The machine should be constructed with minimum budget |
-| 04. | Dimension |5×5×5 |
+| 01. | Cost | The machine should be constructed with minimum budget |
+| 02. | Dimension |2x2x2 cubic feet  |
 
 **1.3 Identifying Client's Objectives**
 
@@ -35,18 +30,22 @@
 | ------ | ---------- |
 | 01. | Machine should be semi-automatic. |
 | 02. | Machine should be user friendly. |  
-| 03. | Machine should take both wet waste and dry waste as input. |
+| 03. | Machine should take only dry waste as input. |
 | 04. | Machine should be static. |
-| 05. | There should be an indication after the process is completed. |
+
+### Problem definition version 1.1 :
+ Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. 
+
 
 **1.4 Identify Constraints**
 
 | Sl No. | Constraints |
 | ------ | ----------- |
 | 01. | Cost of the machine should be within Rs. 5000 |
-| 02. | The dimensions of the machine should be within      |
-| 03. | The maximum weight of the machine should be    |
-| 04. | The machine should work for 3 hours continuously. |
+| 02. | The dimensions of the machine should be within (2x2x2) cubic feet. |
+
+
+
 
 **1.5 Establish Functions**
 
@@ -55,8 +54,9 @@
 | 01. | Cutting the waste materials. | 
 | 02. | Provision to add soil. |
 | 03. | Mixing the cut materials and soil. |
-| 04. | Removing the water content present. |
-| 05. | Provision to give out the product. |
+| 04. | There should be an indication after the process is completed. |
+| 05. | Dispensing of compost. |
+
  
 
 **# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE**
