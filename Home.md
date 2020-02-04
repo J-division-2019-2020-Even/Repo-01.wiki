@@ -234,3 +234,8 @@ _2.6.3 Justification_
 |   | Static | + | It is static. |
 |   | Cost | Due to the presence of shredding machine, it is costly. |
 |   | Ease of use | + | Easy to operate. |
+
+
+
+Selected design is. 
+![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681785-14e18300-46e5-11ea-9b0c-7a82b6c31736.jpg)
