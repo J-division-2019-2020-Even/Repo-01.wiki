@@ -84,13 +84,11 @@ continuously. Machine should indicate the user after process is completed.
  
 **2.2 Function Tree**
 
-![IMG_20200204_110112](https://user-images.githubusercontent.com/59859793/73716712-d4622380-473d-11ea-9535-8bea61ae4999.jpg)
-
-
+![IMG_20200204_110112](https://user-images.githubusercontent.com/59859793/73717576-3e7bc800-4740-11ea-8056-cc1c9a4c27c7.jpg)
 
 **2.3 Function Clustering**
 
-![PicsArt_02-04-11 15 13](https://user-images.githubusercontent.com/59859793/73717406-b695be00-473f-11ea-9e23-9a35db452656.jpg)
+![PicsArt_02-04-11 15 13](https://user-images.githubusercontent.com/59859793/73717578-3facf500-4740-11ea-9be3-d26c49bcf3a0.jpg)
 
 _2.3.1 Sub Systems identified_
 1. Cutting 
