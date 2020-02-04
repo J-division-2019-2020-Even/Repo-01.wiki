@@ -25,7 +25,7 @@ Table 7: Assigned weights to objectives
 | 1. | Semi- automatic | 9 |
 | 2. | User friendly | 8 |
 | 3. | Static | 5 |
-| 4. | Cost | 5 |
+| 4. | Cost | 4 |
 | 5. | Easy to use | 6 | 
 
 _2.6.2 Pugh Chart_
@@ -46,7 +46,7 @@ _2.6.3 Justification_
 | Concepts | Objectives | Score Given | Justification |
 | -------- | ---------- | ----------- | ------------- |
 | Concept 1 | Semi automatic | Datum | Depends on user input |
-|   | | User friendly | Datum | Work efficiently |
+|   | User friendly | Datum | Work efficiently |
 |   | Static | Datum | It is static |
 |   | Cost | Datum | Materials are not that costly |
 |   | Ease of use | Datum |  Easy to operate. |
@@ -56,14 +56,14 @@ _2.6.3 Justification_
 |   | Cost | + | It is not costly and can be afforded at a low cost. |
 |   | Ease of use | + | Machine can be operated very easily. |
 | Concept 3 | Semi automatic | + | Depends mostly on user input. |
-|   | User friendly | + It can compost organic waste. |
+|   | User friendly | + | It can compost organic waste. |
 |   | Static | + | It is static. |
 |   | Cost | - | It is quite costly. |
 |   | Ease of use | + | Can be operated easily. |
 | Concept 4 | Semi automatic | + | It depends mostly on user input. |
 |   | User friendly | ++ | Can efficiently compost organic waste materials. |
 |   | Static | + | It is static. |
-|   | Cost | Due to the presence of shredding machine, it is costly. |
+|   | Cost | - | Due to the presence of shredding machine, it is costly. |
 |   | Ease of use | + | Easy to operate. |
 
 
