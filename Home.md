@@ -53,10 +53,6 @@ Advantages of Composting machine:
 *The internal mixing blades automatically stop when compost removal door is opened.
 
 
-# Problem definition:-
-
-# Need statement:
- To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease  costs.
 
 
 
