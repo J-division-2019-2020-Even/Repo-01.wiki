@@ -54,9 +54,11 @@ Advantages of Composting machine:
 
 
 # Problem definition:-
-Design a semi-automatic Composting machine, which is able 
-to do Composting process, it should be static and user-friendly.it should have provision to add soil and organic waste.and it should hold the organic wasteand  cut the organic materials and mix the cut materials with soil. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 5000 and it should work for 3 hours 
-continuously. Machine should indicate the user after process is completed. 
+
+# Need statement:
+ To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease human labour and costs.
+
+
 
 # References-
 Compost: https://en.wikipedia.org/wiki/Compost
@@ -142,6 +144,11 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.pmu.edu.sa/Atta
 | 05. | Mixing the cut materials and soil. |
 | 06. | Removing the water content present. |
 | 07. | Provision to give out the product. |
+
+# Problem definition-
+Design a semi-automatic Composting machine, which is able 
+to do Composting process, it should be static and user-friendly.it should have provision to add soil and organic waste.and it should hold the organic waste and  cut the organic materials and mix the cut materials with soil. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 5000 and it should work for 3 hours 
+continuously. Machine should indicate the user after process is completed. 
  
 **2.2 Function Tree**
 
