@@ -33,7 +33,7 @@
 | 03. | Machine should take only dry waste as input. |
 | 04. | Machine should be static. |
 
-### Problem definition version 1.1 :
+#  Problem definition version 1.1 :
  Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. 
 
 
@@ -44,7 +44,8 @@
 | 01. | Cost of the machine should be within Rs. 5000 |
 | 02. | The dimensions of the machine should be within (2x2x2) cubic feet. |
 
-
+# Problem Definition Version 1.2:
+ Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.
 
 
 **1.5 Establish Functions**
@@ -57,7 +58,10 @@
 | 04. | There should be an indication after the process is completed. |
 | 05. | Dispensing of compost. |
 
- 
+# Problem Definition Version 1.2:
+ Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.The machine should have provision to add the organic waste materials and soil. It should be able to cut the organic waste and mix it with the soil. It should give an indication after the process is completed and should be able to dispense the compost.
+
+
 
 **# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE**
 
@@ -80,7 +84,9 @@ continuously. Machine should indicate the user after process is completed.
  
 **2.2 Function Tree**
 
-![IMG-20200203-WA0057](https://user-images.githubusercontent.com/59859793/73672221-8106bb80-46d2-11ea-9a00-c88e3440ff62.jpg)
+![IMG_20200204_110112](https://user-images.githubusercontent.com/59859793/73716712-d4622380-473d-11ea-9535-8bea61ae4999.jpg)
+
+
 
 **2.3 Function Clustering**
 
