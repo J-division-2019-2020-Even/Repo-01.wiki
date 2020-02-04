@@ -90,7 +90,7 @@ continuously. Machine should indicate the user after process is completed.
 
 **2.3 Function Clustering**
 
-![PicsArt_02-03-10 04 23](https://user-images.githubusercontent.com/59859793/73672228-83691580-46d2-11ea-9d68-7126f8e0fe80.jpg)
+![PicsArt_02-04-11 15 13](https://user-images.githubusercontent.com/59859793/73717406-b695be00-473f-11ea-9e23-9a35db452656.jpg)
 
 _2.3.1 Sub Systems identified_
 1. Cutting 
