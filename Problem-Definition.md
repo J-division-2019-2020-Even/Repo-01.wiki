@@ -1,7 +1,7 @@
 # Need statement:
  To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease  costs.
 
-### 1.1 Question and Answer
+# 1.1 Question and Answer
 
 
 | Sl No. | Question | Answer | Objective/Function/Constraint |
@@ -17,14 +17,14 @@
 | 09. | How much volume should it be able to contain? |  cubic feet| Objective |
 | 10. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
 
-**1.2 Basic Survey and requirements**
+# 1.2 Basic Survey and requirements
 
 |   | Observations from survey | Requirements |
 | - | ------------------------ | ------------ |
 | 01. | Cost | The machine should be constructed with minimum budget |
 | 02. | Dimension |2x2x2 cubic feet  |
 
-**1.3 Identifying Client's Objectives**
+# 1.3 Identifying Client's Objectives
 
 | Sl No. | Objectives |
 | ------ | ---------- |
@@ -33,22 +33,22 @@
 | 03. | Machine should take only dry waste as input. |
 | 04. | Machine should be static. |
 
-#  Problem definition version 1.1 :
+##  Problem definition version 1.1 :
  Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. 
 
 
-**1.4 Identify Constraints**
+# 1.4 Identify Constraints
 
 | Sl No. | Constraints |
 | ------ | ----------- |
 | 01. | Cost of the machine should be within Rs. 5000 |
 | 02. | The dimensions of the machine should be within (2x2x2) cubic feet. |
 
-# Problem Definition Version 1.2:
+##  Problem Definition Version 1.2:
  Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.
 
 
-**1.5 Establish Functions**
+# 1.5 Establish Functions
 
 | Sl No. | Functions |
 | ------ | --------- |
@@ -58,14 +58,14 @@
 | 04. | There should be an indication after the process is completed. |
 | 05. | Dispensing of compost. |
 
-# Problem Definition Version 1.2:
+## Problem Definition Version 1.2:
  Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.The machine should have provision to add the organic waste materials and soil. It should be able to cut the organic waste and mix it with the soil. It should give an indication after the process is completed and should be able to dispense the compost.
 
 
 
 **# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE**
 
-**2.1 Establishing Functions**
+# 2.1 Establishing Functions
 
 | Sl No. | Functions |
 | ------ | --------- |
@@ -77,16 +77,16 @@
 | 06. | Removing the water content present. |
 | 07. | Provision to give out the product. |
 
-# Problem definition-
+##  Problem definition-
 Design a semi-automatic Composting machine, which is able 
 to do Composting process, it should be static and user-friendly.it should have provision to add soil and organic waste.and it should hold the organic waste and  cut the organic materials and mix the cut materials with soil. Machine must not exceed the volume of 5 cubic feet, budget to build should not exceed Rs. 5000 and it should work for 3 hours 
 continuously. Machine should indicate the user after process is completed. 
  
-**2.2 Function Tree**
+# 2.2 Function Tree
 
 ![IMG_20200204_110112](https://user-images.githubusercontent.com/59859793/73717576-3e7bc800-4740-11ea-8056-cc1c9a4c27c7.jpg)
 
-**2.3 Function Clustering**
+# 2.3 Function Clustering
 
 ![PicsArt_02-04-11 15 13](https://user-images.githubusercontent.com/59859793/73717578-3facf500-4740-11ea-9be3-d26c49bcf3a0.jpg)
 
@@ -95,7 +95,7 @@ _2.3.1 Sub Systems identified_
 2. Storing
 3. Interface unit
 
-**2.4 Morphological Chart**
+# 2.4 Morphological Chart
 
 |   | Functions | Mean 1 | Mean 2 | Mean 3 | 
 | - | --------- | ------ | ------ | ------ | 
