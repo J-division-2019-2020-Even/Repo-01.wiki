@@ -56,7 +56,7 @@ Advantages of Composting machine:
 # Problem definition:-
 
 # Need statement:
- To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease human labour and costs.
+ To develop an efficient and cheap machine for composting to increase the efficiency,uniformity in Composting pattern and to decrease  costs.
 
 
 
