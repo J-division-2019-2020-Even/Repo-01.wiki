@@ -4,7 +4,7 @@ _2.5.1 Concept 1_
 
 _2.5.2 Concept 2_
 
-![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681785-14e18300-46e5-11ea-9b0c-7a82b6c31736.jpg)
+![IMG_20200204_211950](https://user-images.githubusercontent.com/59859793/73761916-7c570b80-4795-11ea-92a0-9741219e82ba.jpg)
 
 _2.5.3 Concept 3_
 
@@ -12,7 +12,7 @@ _2.5.3 Concept 3_
 
 _2.5.4 Concept 4_
 
-![PicsArt_02-03-10 24 18](https://user-images.githubusercontent.com/59859793/73673169-3423e480-46d4-11ea-86b5-514df5f19650.jpg)
+![IMG_20200204_212010](https://user-images.githubusercontent.com/59859793/73761921-7f51fc00-4795-11ea-8ed7-2c639ee602f0.jpg)
 
 **2.6 Concept Selection**
 
@@ -67,6 +67,5 @@ _2.6.3 Justification_
 |   | Ease of use | + | Easy to operate. |
 
 
-
-Selected design is. 
-![IMG_20200204_001447](https://user-images.githubusercontent.com/59859793/73681785-14e18300-46e5-11ea-9b0c-7a82b6c31736.jpg)
+**Selected design is**
+![IMG_20200204_212010](https://user-images.githubusercontent.com/59859793/73761921-7f51fc00-4795-11ea-8ed7-2c639ee602f0.jpg)
