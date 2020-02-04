@@ -63,7 +63,7 @@
 
 
 
-**# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE**
+# CONCEPTUAL DESIGN AND PRODUCT ARCHITECTURE
 
 # 2.1 Establishing Functions
 
@@ -90,7 +90,7 @@ continuously. Machine should indicate the user after process is completed.
 
 ![PicsArt_02-04-11 15 13](https://user-images.githubusercontent.com/59859793/73717578-3facf500-4740-11ea-9be3-d26c49bcf3a0.jpg)
 
-_2.3.1 Sub Systems identified_
+## 2.3.1 Sub Systems identified
 1. Cutting 
 2. Storing
 3. Interface unit
