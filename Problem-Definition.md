@@ -75,8 +75,7 @@
 | 03. | Cutting the waste materials. | 
 | 04. | Provision to add soil. |
 | 05. | Mixing the cut materials and soil. |
-| 06. | Removing the water content present. |
-| 07. | Dispensing of compost. |
+| 06. | Dispensing of compost. |
  
  
 # 2.2 Function Tree
