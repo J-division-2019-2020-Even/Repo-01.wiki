@@ -43,6 +43,7 @@
 | ------ | ----------- |
 | 01. | Cost of the machine should be within Rs. 5000 |
 | 02. | The dimensions of the machine should be within (2x2x2) cubic feet. |
+|03.| Only dry organic waste should be feed. |
 
 ##  Problem Definition Version 1.2:
  Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.
