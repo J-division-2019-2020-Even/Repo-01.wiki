@@ -30,7 +30,7 @@
 | ------ | ---------- |
 | 01. | Machine should be semi-automatic. |
 | 02. | Machine should be user friendly. |  
-| 03. | Machine should take only dry waste as input. |
+| 03. | Ease of use. |
 | 04. | Machine should be static. |
 
 ##  Problem definition version 1.1 :
