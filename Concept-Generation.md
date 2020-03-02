@@ -65,5 +65,5 @@ _2.6.3 Justification_
 
 **Selected design is**
 
-![](![IMG-20200204-WA0007](https://user-images.githubusercontent.com/59859793/73758862-2bddaf00-4791-11ea-8e52-bb52ffa89a24.jpg))
+
 
