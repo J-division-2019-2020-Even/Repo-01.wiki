@@ -11,7 +11,7 @@
 | 03. | Will the input waste include dry or wet waste? | Dry waste | Objective |
 | 04. | Machine should be fixed or portable? | Fixed | Objective |
 | 05. | How much should the machine cost? | Rs. 5000 | Constraint |
-| 06. | What should be the dimensions of the machine? |  (2x2x2) cubic feet| Constraint |
+| 06. | What should be the dimensions of the machine? |  (1.5x1.5x1.5) cubic feet| Constraint |
 | 07. | Should there be an indication after the process is completed? |	Yes | Function |
 | 08. | Do you require a battery backup? | No | Objective |
 | 09. | How much volume should it be able to contain? | 15 cubic cm| Objective |
