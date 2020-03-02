@@ -1,17 +1,13 @@
 _2.5.1 Concept 1_
-
 ![IMG-20200204-WA0006](https://user-images.githubusercontent.com/59859793/73758853-284a2800-4791-11ea-952b-600c65628b4f.jpg)
 
 _2.5.2 Concept 2_
-
-![IMG_20200204_211950](https://user-images.githubusercontent.com/59859793/73761916-7c570b80-4795-11ea-92a0-9741219e82ba.jpg)
-
-_2.5.3 Concept 3_
-
 ![IMG-20200204-WA0007](https://user-images.githubusercontent.com/59859793/73758862-2bddaf00-4791-11ea-8e52-bb52ffa89a24.jpg)
 
-_2.5.4 Concept 4_
+_2.5.3 Concept 3_
+![IMG_20200204_211950](https://user-images.githubusercontent.com/59859793/73761916-7c570b80-4795-11ea-92a0-9741219e82ba.jpg)
 
+_2.5.4 Concept 4_
 ![IMG_20200204_212010](https://user-images.githubusercontent.com/59859793/73761921-7f51fc00-4795-11ea-8ed7-2c639ee602f0.jpg)
 
 **2.6 Concept Selection**
