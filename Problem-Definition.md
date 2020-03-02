@@ -22,7 +22,7 @@
 |   | Observations from survey | Requirements |
 | - | ------------------------ | ------------ |
 | 01. | Cost | The machine should be constructed with minimum budget |
-| 02. | Dimension |2x2x2 cubic feet  |
+| 02. | Dimension |1.5x1.5x 1.5 cubic feet  |
 
 # 1.3 Identifying Client's Objectives
 
@@ -42,7 +42,7 @@
 | Sl No. | Constraints |
 | ------ | ----------- |
 | 01. | Cost of the machine should be within Rs. 5000 |
-| 02. | The dimensions of the machine should be within (2x2x2) cubic feet. |
+| 02. | The dimensions of the machine should be within (1.5x1.5x1.5) cubic feet. |
 |03.| Only dry organic waste should be feed. |
 
 ##  Problem Definition Version 1.2:
@@ -60,7 +60,7 @@
 | 05. | Dispensing of compost. |
 
 ## Problem Definition Version 1.3:
- Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (2x2x2) feet and should cost within Rs. 5000.The machine should have provision to add the organic waste materials and soil. It should be able to cut the organic waste and mix it with the soil. It should give an indication after the process is completed and should be able to dispense the compost.
+ Design a semi automatic composting machine, which takes only dry waste as input, which is able to prepare compost and is static and user friendly. It should have dimensions within (1.5x1.5x1.5) feet and should cost within Rs. 5000.The machine should have provision to add the organic waste materials and soil. It should be able to cut the organic waste and mix it with the soil. It should give an indication after the process is completed and should be able to dispense the compost.
 
 
 
