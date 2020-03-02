@@ -65,4 +65,5 @@ _2.6.3 Justification_
 
 **Selected design is**
 
-![IMG_20200204_211950](https://user-images.githubusercontent.com/59859793/73761916-7c570b80-4795-11ea-92a0-9741219e82ba.jpg)
+![](![IMG-20200204-WA0007](https://user-images.githubusercontent.com/59859793/73758862-2bddaf00-4791-11ea-8e52-bb52ffa89a24.jpg))
+
