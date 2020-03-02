@@ -65,5 +65,7 @@ _2.6.3 Justification_
 
 **Selected design is**
 
+![](https://github.com/J-division-2019-2020-Even/Repo-01/blob/master/final%20system.jfif)
+
 
 
