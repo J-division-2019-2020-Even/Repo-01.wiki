@@ -1,3 +1,11 @@
+# 3D Modelling
+![Screenshot (3)](https://user-images.githubusercontent.com/59859793/75738358-14f69200-5d28-11ea-9c54-1cf873672819.png)
+
+![Screenshot (4)](https://user-images.githubusercontent.com/59859793/75738368-1a53dc80-5d28-11ea-9eb0-d151685b94b0.png)
+
+![Screenshot (5)](https://user-images.githubusercontent.com/59859793/75738384-217aea80-5d28-11ea-877c-09c137401f6e.png)
+
+
 # Flowchart
 ![](https://github.com/J-division-2019-2020-Even/Repo-01/blob/master/flow%20chart.jfif)
 
