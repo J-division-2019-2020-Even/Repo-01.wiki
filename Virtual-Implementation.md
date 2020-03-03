@@ -36,4 +36,5 @@ and motor size=15rpm
 
 for motor2=battery size= 3A-h
 motor size=60rpm
+![IMG_20200303_084634](https://user-images.githubusercontent.com/59859793/75739770-cba84180-5d2b-11ea-8cf8-0b247275a14f.jpg)
 
