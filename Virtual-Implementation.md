@@ -28,3 +28,12 @@ sl.no|Part name|material with which part is made up of|specification of the part
 09|Motor driver|-|L298N|1|-|
 10|shaft for soil mixing|acrylicl sheet|15 cm long,1cm radius|1|cutting,bending|
 
+
+# Motor sizing and battery sizing
+
+for motor 1= battery size=7.6A-h
+and motor size=15rpm
+
+for motor2=battery size= 3A-h
+motor size=60rpm
+
