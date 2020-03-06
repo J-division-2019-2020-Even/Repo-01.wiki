@@ -17,7 +17,6 @@
 
 |sl.no|Part name|material with which part is made up of|specification of the part|Quantity required|Fabrication process if needed|
 |-----|---------|--------------------------------------|-------------------------|-----------------|----------------------------|
-
 |01|Container|Acrylic sheet|(16x16x16)cm|4|cutting &Bending|
 |02|Blades for soil mixing|Foam sheet|1cm thick,7cm long,2cm wide|5|Laser cutting|
 |03|blades for shredding|metal sheet|1cm thick,12cm long,3cm wide|10|cuttting|
