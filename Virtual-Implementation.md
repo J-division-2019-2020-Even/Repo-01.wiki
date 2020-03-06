@@ -11,8 +11,7 @@
 
 
 # Circuit Diagram
-![](https://github.com/J-division-2019-2020-Even/Repo-01/blob/master/circuit.jfif)
-
+![Screenshot (5)](https://user-images.githubusercontent.com/59859793/76077741-4f318f00-5fc7-11ea-9af5-efda6e8bb9e5.png)
 # Bill of Material
 
 |sl.no|Part name|material with which part is made up of|specification of the part|Quantity required|Fabrication process if needed|
