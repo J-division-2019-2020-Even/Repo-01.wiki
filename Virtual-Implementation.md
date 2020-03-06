@@ -7,7 +7,7 @@
 
 
 # Flowchart
-![](https://github.com/J-division-2019-2020-Even/Repo-01/blob/master/flow%20chart.jfif)
+![Screenshot (2)](https://user-images.githubusercontent.com/59859793/76077306-79368180-5fc6-11ea-9343-ae0de8379360.png)
 
 
 # Circuit Diagram
