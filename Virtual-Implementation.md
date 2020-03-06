@@ -15,19 +15,19 @@
 
 # Bill of Material
 
-sl.no|Part name|material with which part is made up of|specification of the part|Quantity required|Fabrication process if needed|
------|---------|-------------------------------------|-------------------------|-----------------|-----------------------------|
+|sl.no|Part name|material with which part is made up of|specification of the part|Quantity required|Fabrication process if needed|
+|-----|---------|--------------------------------------|-------------------------|-----------------|----------------------------|
 
 |01|Container|Acrylic sheet|(16x16x16)cm|4|cutting &Bending|
-02|Blades for soil mixing|Foam sheet|1cm thick,7cm long,2cm wide|5|Laser cutting|
-03|blades for shredding|metal sheet|1cm thick,12cm long,3cm wide|10|cuttting|
-04|Stands|foam sheets|(4x4x4)cm|4|cutting|
-05|DC geared motor 1|-|12 v|1|-|
-06|DC geared motor 2|-|12 v,10 rpm|1|-|
-07|stepper motor|-|5v|1|-|
-08|Motor driver|-|L298N|1|-|
-09|shaft for soil mixing|acrylicl sheet|15 cm long,1cm radius|1|cutting,bending|
-10|Pipe|acrylic sheet|(15x16x16)cm|4|cutting,bending|
+|02|Blades for soil mixing|Foam sheet|1cm thick,7cm long,2cm wide|5|Laser cutting|
+|03|blades for shredding|metal sheet|1cm thick,12cm long,3cm wide|10|cuttting|
+|04|Stands|foam sheets|(4x4x4)cm|4|cutting|
+|05|DC geared motor 1|-|12 v|1|-|
+|06|DC geared motor 2|-|12 v,10 rpm|1|-|
+|07|stepper motor|-|5v|1|-|
+|08|Motor driver|-|L298N|1|-|
+|09|shaft for soil mixing|acrylicl sheet|15 cm long,1cm radius|1|cutting,bending|
+|10|Pipe|acrylic sheet|(15x16x16)cm|4|cutting,bending|
 
 # Motor sizing and battery sizing
 
