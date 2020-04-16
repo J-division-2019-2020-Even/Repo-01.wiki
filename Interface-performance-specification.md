@@ -20,3 +20,9 @@
 |Material Interaction|No|No|
 |Data Interaction|Yes|No|
 |Spatial Interaction|Yes|No|
+
+|Cutting|Mixing|Indication|
+|-------|------|----------|
+|Material Interaction|Specification:
+1.Material:Cut waste.
+2.The waste which is cut is passed to the mixing box.|-|
