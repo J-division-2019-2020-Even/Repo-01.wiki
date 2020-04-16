@@ -23,6 +23,6 @@
 
 |Cutting|Mixing|Indication|
 |-------|------|----------|
-|Material Interaction|Specification:
-1.Material:Cut waste.
-2.The waste which is cut is passed to the mixing box.|-|
+|Material Interaction|Specification:The waste which is cut is passed to the mixing box.|-|
+|Data Interaction|Specification:Receives data of stopping of cutting process to open door.|-|
+|Spatial Interaction|Specification:Subsystems are connected with 3 degrees of freedom(1 for rotating cutting blades and 2 for opening and closing doors.)|-|
